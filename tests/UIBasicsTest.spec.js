@@ -1,5 +1,4 @@
 
-
 // import annotation from playwright module
 const {test, expect} = require('@playwright/test');
 const { log } = require('node:console');
