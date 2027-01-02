@@ -1,3 +1,5 @@
+({page}) is an built in fixture in playwright; which is provided by the test runner automatically and this fixture gives browser page object thorugh which we perform browser actions (like page.goto, page.title, etc). 
+
 Locating Web elements on the webpage.
 1. property (id, name, etc)
 2. CSS
