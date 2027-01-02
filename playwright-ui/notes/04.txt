@@ -1,0 +1,5 @@
+Locating Web elements on the webpage.
+1. property (id, name, etc)
+2. CSS
+3. XPATH
+
